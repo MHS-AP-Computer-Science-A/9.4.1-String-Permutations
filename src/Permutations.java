@@ -7,14 +7,7 @@ public class Permutations {
      * @param s       the characters chosen so far
      */
     public static void generatePermutations(String letters, String s) {
-        if (letters.length() == s.length()) {
-            System.out.println(s);
-        } else {
-            for (int i = 0; i < letters.length(); i++) {
-                String newLetters = letters; //letters.substring(0, i) + letters.substring(i+1);
-                generatePermutations(newLetters, s + letters.substring(i, i + 1));
-            }
-        }
+
     }
 
     public static void main(String[] args) {
